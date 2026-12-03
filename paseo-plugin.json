@@ -1,0 +1,12 @@
+{
+  "id": "paseo-workspace-defaults",
+  "name": "Workspace defaults",
+  "description": "Start new worktrees from the primary branch and remember checkout preferences for each project.",
+  "media": [
+    "assets/screenshot-primary-branch.png",
+    "assets/screenshot-project-directory.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.18.2"
+  }
+}
